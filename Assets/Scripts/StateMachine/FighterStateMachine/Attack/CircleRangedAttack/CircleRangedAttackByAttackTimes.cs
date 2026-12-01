@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-public class CircleSpecialAttackByAttackTimes : BaseCircleSpecialAttack {
+public class CircleRangedAttackByAttackTimes : BaseCircleRangedAttack {
 
     [Header("Trigger")]
     [SerializeField] private int TriggerSpecialAttackInterval = 4;
@@ -13,6 +13,7 @@ public class CircleSpecialAttackByAttackTimes : BaseCircleSpecialAttack {
     }
     
     protected override bool SpecialAttackCondition() {
+        if (this.TriggerSpecialAttackInterval == 0) return true;
         return (this.AttackTimes + 1) % this.TriggerSpecialAttackInterval == 0;
     }
 }

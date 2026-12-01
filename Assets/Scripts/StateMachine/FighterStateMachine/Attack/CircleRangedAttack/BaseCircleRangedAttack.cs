@@ -1,17 +1,17 @@
 ﻿
 using UnityEngine;
 
-public abstract class BaseCircleSpecialAttack : MeleeAttackState {
+public abstract class BaseCircleRangedAttack : RangedAttackState {
 
-    [Header("Special Attack")]
-    [SerializeField] private PoolGO BulletPrefab;
-    [SerializeField] private float Angle = 60.0f;
+    [Header("Circle Attack")]
     [SerializeField] private float InitialDistance = 0.5f;
+    [SerializeField] private float TotalAngle = 360.0f;
+    [SerializeField] private float IntervalAngle = 60.0f;
     
-    protected abstract override bool SpecialAttackCondition();
+    protected override abstract bool SpecialAttackCondition();
 
     protected override void SpecialAttack() {
-        for (float a = 0.0f; a <= 360.0f; a += Angle) {
+        for (float a = -TotalAngle / 2.0f; a <= TotalAngle / 2.0f; a += IntervalAngle) {
             Vector3 rotVec = (Quaternion.AngleAxis(a, Vector3.up) * Vector3.right).normalized;
             Vector3 pos = this.Controller.Center.position + InitialDistance * rotVec;
             
