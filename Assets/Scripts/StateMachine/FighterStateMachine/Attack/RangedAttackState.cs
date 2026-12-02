@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class RangedAttackState : AttackState {
 
-    [SerializeField] private PoolGO BulletPrefab;
+    [SerializeField] protected PoolGO BulletPrefab;
     
     protected override void NormalAttack(){
         if(AttackParticle) AttackParticle.Play();
