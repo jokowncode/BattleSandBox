@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 2520, y: -264}
+  position: {x: 2696, y: -296}
   ports:
     keys:
     - PreNode
@@ -25,7 +25,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: NextDialog
-        node: {fileID: 4451625870269852955}
+        node: {fileID: -3198380248505748067}
         reroutePoints: []
       _direction: 0
       _connectionType: 0
@@ -68,7 +68,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u56E0\u4E3A\u5979\u5F88\u6B63\u4E49\uFF0C\u4F5C\u6218\u80FD\u529B\u4E5F\u5F88\u5F3A\u3002\u5F53\u7136\uFF0C\u4ECE\u79C1\u5FC3\u4E0A\u6765\u8BF4\u2014\u2014\u56E0\u4E3A\u5979\u662F\u6211\u7684\u540C\u80DE\u3002"
+  DialogText: "\u4F60\u4EEC\u90FD\u5F88\u5389\u5BB3\u3002\u4F46\u5979\u4F5C\u4E3A\u6E05\u7406\u961F\u7684\u961F\u957F\uFF0C\u5177\u6709\u66F4\u4E13\u4E1A\u7684\u6218\u6597\u6307\u6325\u80FD\u529B\u3002\u6700\u96BE\u5F97\u7684\uFF0C\u662F\u5979\u5728\u9762\u4E34\u751F\u547D\u5371\u9669\u65F6\u3001\u8FD8\u80FD\u4F9D\u7136\u575A\u5B88\u4FDD\u62A4\u4ED6\u4EBA\u7684\u4FE1\u5FF5\u3002"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u71B5\u535A\u58EB"
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 3240, y: -264}
+  position: {x: 3352, y: -280}
   ports:
     keys:
     - PreNode
@@ -183,7 +183,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: NextDialog
-        node: {fileID: 3972713013555515585}
+        node: {fileID: 5036570409529379792}
         reroutePoints: []
       _direction: 0
       _connectionType: 0
@@ -329,7 +329,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: -344, y: -264}
+  position: {x: -616, y: -248}
   ports:
     keys:
     - PreNode
@@ -486,7 +486,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 152, y: -264}
+  position: {x: -152, y: -248}
   ports:
     keys:
     - PreNode
@@ -630,6 +630,85 @@ MonoBehaviour:
   AfterDialogInvokeAction: 
   Options: []
   NextDialog: {fileID: 0}
+--- !u!114 &-3331761364115161440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ffc0c38e31844b7976ae8323e75349c, type: 3}
+  m_Name: Dialog
+  m_EditorClassIdentifier: 
+  graph: {fileID: 11400000}
+  position: {x: 1640, y: -280}
+  ports:
+    keys:
+    - PreNode
+    - Options
+    - NextDialog
+    values:
+    - _fieldName: PreNode
+      _node: {fileID: -3331761364115161440}
+      _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: NextDialog
+        node: {fileID: 9153667189388335599}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Options
+      _node: {fileID: -3331761364115161440}
+      _typeQualifiedName: OptionData[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: NextDialog
+      _node: {fileID: -3331761364115161440}
+      _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: PreNode
+        node: {fileID: 9150357788687045714}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  PreNode: {fileID: 0}
+  ClueNames: []
+  Background: {fileID: 0}
+  BackgroundCharacterPortraits:
+  - {fileID: 21300000, guid: 466407354ecbbec4bab43dc8bf2ae90a, type: 3}
+  NotBackground: 0
+  BackgroundIsFadeIn: 0
+  BackgroundIsFadeOut: 0
+  SlotPrefab: {fileID: 0}
+  DialogTipTexts: []
+  DialogAudio: {fileID: 8300000, guid: ae7da63a184a2e1459f67e3798c8e421, type: 3}
+  DialogBGM: {fileID: 0}
+  IsDialogBGMFade: 1
+  DialogBGMFadeTime: 1
+  CharacterAudioVolume: 1
+  BGMVolume: 1
+  Video: {fileID: 0}
+  DialogText: "\u6211\u73B0\u5728\u5200\u67AA\u4E0D\u5165\uFF0C\u968F\u968F\u4FBF\u4FBF\u624B\u6495\u90A3\u4E9B\u58EB\u5175\u3002\u6211\u90FD\u8FD9\u4E48\u5389\u5BB3\u4E86\uFF0C\u71B5\u535A\u58EB\u8FD8\u770B\u4E0D\u4E0A\u6211\uFF01"
+  IsConstantVelocity: 1
+  DialogTypeWriterDuration: 1
+  CharacterName: "\u5E03\u6D1B\u514B"
+  CharacterPortrait: {fileID: 0}
+  HasProgressBar: 0
+  AutoPlayIfNotContent: 1
+  BeforeDialogInvokeAction: 
+  AfterDialogInvokeAction: 
+  Options: []
+  NextDialog: {fileID: 0}
 --- !u!114 &-3198380248505748067
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -643,7 +722,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 2040, y: -264}
+  position: {x: 2376, y: -280}
   ports:
     keys:
     - PreNode
@@ -655,7 +734,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: NextDialog
-        node: {fileID: 9150357788687045714}
+        node: {fileID: 4451625870269852955}
         reroutePoints: []
       _direction: 0
       _connectionType: 0
@@ -675,7 +754,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: PreNode
-        node: {fileID: 4451625870269852955}
+        node: {fileID: -9137305989898526955}
         reroutePoints: []
       _direction: 1
       _connectionType: 0
@@ -698,7 +777,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u5443\u2026\u2026\u5176\u5B9E\u4E5F\u6CA1\u4EC0\u4E48\u2026\u2026\u6211\u3001\u6211\u4E5F\u8FD8\u6709\u5F88\u591A\u4E8B\u8981\u5411\u535A\u58EB\u4E86\u89E3\u5462\u3002"
+  DialogText: "\u6211\u3001\u6211\u4E5F\u4E0D\u6E05\u695A\u2026\u2026\u6211\u4E5F\u8FD8\u6709\u5F88\u591A\u4E8B\u8981\u5411\u535A\u58EB\u4E86\u89E3\u5462\u3002"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u6728\u536B\u4E03"
@@ -866,85 +945,6 @@ MonoBehaviour:
   AfterDialogInvokeAction: 
   Options: []
   NextDialog: {fileID: 0}
---- !u!114 &-2412642676998813155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ffc0c38e31844b7976ae8323e75349c, type: 3}
-  m_Name: Dialog
-  m_EditorClassIdentifier: 
-  graph: {fileID: 11400000}
-  position: {x: 4440, y: -264}
-  ports:
-    keys:
-    - PreNode
-    - Options
-    - NextDialog
-    values:
-    - _fieldName: PreNode
-      _node: {fileID: -2412642676998813155}
-      _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      connections:
-      - fieldName: NextDialog
-        node: {fileID: -1751905319023952134}
-        reroutePoints: []
-      _direction: 0
-      _connectionType: 0
-      _typeConstraint: 0
-      _dynamic: 0
-    - _fieldName: Options
-      _node: {fileID: -2412642676998813155}
-      _typeQualifiedName: OptionData[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-        PublicKeyToken=null
-      connections: []
-      _direction: 1
-      _connectionType: 0
-      _typeConstraint: 0
-      _dynamic: 0
-    - _fieldName: NextDialog
-      _node: {fileID: -2412642676998813155}
-      _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      connections:
-      - fieldName: PreNode
-        node: {fileID: 2155198040421182264}
-        reroutePoints: []
-      _direction: 1
-      _connectionType: 0
-      _typeConstraint: 0
-      _dynamic: 0
-  PreNode: {fileID: 0}
-  ClueNames: []
-  Background: {fileID: 0}
-  BackgroundCharacterPortraits:
-  - {fileID: 21300000, guid: 163db928e639b2942bede5f24019707a, type: 3}
-  NotBackground: 0
-  BackgroundIsFadeIn: 0
-  BackgroundIsFadeOut: 0
-  SlotPrefab: {fileID: 0}
-  DialogTipTexts: []
-  DialogAudio: {fileID: 8300000, guid: 8be0797a0c676aa4e9ff2745d6878970, type: 3}
-  DialogBGM: {fileID: 0}
-  IsDialogBGMFade: 1
-  DialogBGMFadeTime: 1
-  CharacterAudioVolume: 1
-  BGMVolume: 1
-  Video: {fileID: 0}
-  DialogText: "\u6211\u4EEC\u76EE\u524D\u62C9\u62E2\u4E86\u5DEE\u4E0D\u591A\u4E8C\u4E09\u5341\u4E2A\u4EBA\uFF0C\u4F46\u90FD\u6CA1\u6709\u8F7B\u6613\u8BA9\u4ED6\u4EEC\u8BD5\u836F\u3002\u5408\u9002\u7684\u4EBA\u2026\u2026\u53EA\u6709\u4F60\u4EEC\u4E24\u4E2A\u3002"
-  IsConstantVelocity: 1
-  DialogTypeWriterDuration: 1
-  CharacterName: "\u71B5\u535A\u58EB"
-  CharacterPortrait: {fileID: 0}
-  HasProgressBar: 0
-  AutoPlayIfNotContent: 1
-  BeforeDialogInvokeAction: 
-  AfterDialogInvokeAction: 
-  Options: []
-  NextDialog: {fileID: 0}
 --- !u!114 &-2036065693713623128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -958,7 +958,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 3960, y: -264}
+  position: {x: 4168, y: -280}
   ports:
     keys:
     - PreNode
@@ -1013,7 +1013,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u662F\u7684\uFF0C\u89C9\u9192\u4EC0\u4E48\u80FD\u529B\u5168\u90FD\u57FA\u4E8E\u63A5\u79CD\u4EBA\u81EA\u8EAB\u7684\u6761\u4EF6\u3002\u5C31\u50CF\u51C0\u4E16\u4F1A\u6293\u4E86\u5927\u91CF\u5B9E\u9A8C\u4F53\uFF0C\u4F46\u8D85\u8FC7\u4E03\u6210\u7684\u88AB\u8BD5\u90FD\u6B7B\u4E86\uFF0C\u53EA\u6709\u5C11\u6570\u6210\u4E86\u90A3\u4E9B\u8086\u610F\u6E38\u8D70\u5728\u697C\u9053\u91CC\u7684\u602A\u7269\u3002"
+  DialogText: "\u662F\u7684\uFF0C\u6CE8\u5C04\u4E86nexod\u672A\u5FC5\u4F1A\u83B7\u5F97\u9002\u5408\u6218\u6597\u7684\u80FD\u529B\u3002\u8FD9\u7C7B\u6280\u672F\u7684\u7279\u70B9\u5C31\u662F\u6781\u5176\u5BB9\u6613\u53D7\u4EBA\u4F53\u53D8\u91CF\u7684\u5F71\u54CD\uFF0C\u4E0D\u8BBA\u662FDNA\u8FD8\u662F\u540E\u5929\u517B\u6210\u7684\u8EAB\u4F53\u56E0\u7D20\u3002"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u71B5\u535A\u58EB"
@@ -1037,7 +1037,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 872, y: -264}
+  position: {x: 568, y: -248}
   ports:
     keys:
     - PreNode
@@ -1092,7 +1092,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u54E6\u5929\u54EA\u2026\u2026\u539F\u6765\u526F\u4F5C\u7528\u5C31\u662F\u8FD9\u6837\u7684\uFF1F\u5E03\u6D1B\u514B\u4E5F\u592A\u5E78\u8FD0\u4E86\uFF0C\u8FD9\u53EF\u6BD4\u539F\u6765\u5E05\u591A\u4E86\uFF01\u6211\u600E\u4E48\u4E0D\u65E9\u70B9\u78B0\u5230\u535A\u58EB\uFF1F"
+  DialogText: "\u4F60\u662F\u5E03\u6D1B\u514B\uFF1F\u8FD9\u5C31\u662Fnexod\u7684\u526F\u4F5C\u7528\u5417\uFF1F\u65E2\u80FD\u957F\u9AD8\u8FD8\u80FD\u6DA8\u808C\u8089\uFF0C\u771F\u7FA1\u6155\uFF01"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u6728\u536B\u4E03"
@@ -1116,7 +1116,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 4200, y: -264}
+  position: {x: 4392, y: -280}
   ports:
     keys:
     - PreNode
@@ -1148,7 +1148,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: PreNode
-        node: {fileID: -2412642676998813155}
+        node: {fileID: 2155198040421182264}
         reroutePoints: []
       _direction: 1
       _connectionType: 0
@@ -1171,7 +1171,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "Nexod\u4E5F\u540C\u7406\u3002\u6761\u4EF6\u4E00\u822C\u7684\u4EBA\uFF0C\u5373\u4F7F\u6CE8\u5C04\u4E86Nexod\u4E5F\u672A\u5FC5\u80FD\u83B7\u5F97\u9002\u5408\u6218\u6597\u7684\u80FD\u529B\u3002"
+  DialogText: "\u90A3\u4E9B\u51C0\u4E16\u4F1A\u7684\u88AB\u8BD5\u8005\uFF0C\u6709\u7684\u80FD\u53D8\u6210\u65B0\u7269\u79CD\u6D3B\u4E0B\u53BB\uFF0C\u6709\u7684\u5374\u53EA\u80FD\u762B\u75EA\u751A\u81F3\u6B7B\u4EA1\uFF0C\u5C31\u662F\u56E0\u4E3A\u51C0\u4E16\u4F1A\u4E00\u76F4\u8FFD\u6C42\u6FC0\u8FDB\uFF0C\u6CA1\u6709\u505A\u63A7\u5236\u98CE\u9669\u7684\u6539\u826F\u3002"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u71B5\u535A\u58EB"
@@ -1195,7 +1195,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 632, y: -264}
+  position: {x: 328, y: -248}
   ports:
     keys:
     - PreNode
@@ -1274,7 +1274,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: -88, y: -264}
+  position: {x: -392, y: -248}
   ports:
     keys:
     - PreNode
@@ -1367,13 +1367,11 @@ MonoBehaviour:
   - {fileID: 4451625870269852955}
   - {fileID: -9137305989898526955}
   - {fileID: 5036570409529379792}
-  - {fileID: 3972713013555515585}
   - {fileID: -8269546967905792653}
   - {fileID: 234580327558988513}
   - {fileID: 6222949073688878940}
   - {fileID: -2036065693713623128}
   - {fileID: -1751905319023952134}
-  - {fileID: -2412642676998813155}
   - {fileID: 2155198040421182264}
   - {fileID: -3184625697099553480}
   - {fileID: 956027641504529657}
@@ -1387,6 +1385,7 @@ MonoBehaviour:
   - {fileID: -2454932520291815098}
   - {fileID: 3498057375131824807}
   - {fileID: -4021773884002479417}
+  - {fileID: -3331761364115161440}
 --- !u!114 &234580327558988513
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1400,7 +1399,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 3480, y: -264}
+  position: {x: 3672, y: -280}
   ports:
     keys:
     - PreNode
@@ -1455,7 +1454,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u662F\u7684\uFF0CNexod\u6210\u529F\u4E86\u3002\u5979\u7684\u80FD\u529B\u662F\u80FD\u91CF\u64CD\u63A7\uFF0C\u65E2\u7075\u6D3B\u53C8\u6709\u6740\u4F24\u529B\uFF0C\u662F\u5F88\u7F55\u89C1\u7684\u80FD\u529B\uFF0C\u679C\u7136\uFF0C\u6211\u6CA1\u770B\u9519\u4EBA\u3002"
+  DialogText: "\u662F\u7684\uFF0C\u526F\u4F5C\u7528\u5B8C\u5168\u53BB\u9664\u4E86\u3002\u5979\u7684\u80FD\u529B\u662F\u80FD\u91CF\u64CD\u63A7\uFF0C\u65E2\u7075\u6D3B\u53C8\u6709\u6740\u4F24\u529B\uFF0C\u662F\u5F88\u7F55\u89C1\u7684\u80FD\u529B\u3002"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u71B5\u535A\u58EB"
@@ -1479,7 +1478,7 @@ MonoBehaviour:
   m_Name: Start
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: -600, y: -104}
+  position: {x: -872, y: -88}
   ports:
     keys:
     - NextDialog
@@ -1643,7 +1642,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 0.3
   Video: {fileID: 0}
-  DialogText: "\u7A81\u7136\u2014\u2014\u5B9E\u9A8C\u5BA4\u5916\u4F20\u6765\u523A\u8033\u7684\u91D1\u5C5E\u522E\u64E6\u58F0\uFF0C\u7D27\u63A5\u7740\u662F\u7EDF\u5FA1\u519B\u5DE1\u903B\u961F\u6C89\u91CD\u7684\u811A\u6B65\u58F0\u548C\u543C\u53EB\u3002"
+  DialogText: "\u7A81\u7136\uFF0C\u5B9E\u9A8C\u5BA4\u5916\u4F20\u6765\u731B\u70C8\u7684\u649E\u51FB\u58F0\uFF0C\u7D27\u63A5\u7740\u662F\u7EDF\u5FA1\u519B\u5DE1\u903B\u961F\u6C89\u91CD\u7684\u811A\u6B65\u58F0\u548C\u543C\u53EB"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: 
@@ -1667,7 +1666,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 4680, y: -264}
+  position: {x: 4648, y: -296}
   ports:
     keys:
     - PreNode
@@ -1679,7 +1678,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: NextDialog
-        node: {fileID: -2412642676998813155}
+        node: {fileID: -1751905319023952134}
         reroutePoints: []
       _direction: 0
       _connectionType: 0
@@ -1715,17 +1714,17 @@ MonoBehaviour:
   BackgroundIsFadeOut: 0
   SlotPrefab: {fileID: 0}
   DialogTipTexts: []
-  DialogAudio: {fileID: 8300000, guid: 2f328c64ee97fd14da97be121e1518f1, type: 3}
+  DialogAudio: {fileID: 8300000, guid: 8be0797a0c676aa4e9ff2745d6878970, type: 3}
   DialogBGM: {fileID: 0}
   IsDialogBGMFade: 1
   DialogBGMFadeTime: 1
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u8FD9\u4E48\u8BF4\uFF0C\u535A\u58EB\u770B\u4EBA\u53EF\u771F\u51C6\u554A\uFF1F\u624D\u8BD5\u4E86\u6211\u4EEC\u4E24\u4E2A\uFF0C\u5C31\u90FD\u8BD5\u5BF9\u4E86\u3002"
+  DialogText: "\u6240\u4EE5\uFF0C\u71B5\u535A\u58EB\u4E4B\u524D\u90FD\u6CA1\u6709\u56E2\u961F\uFF0C\u53EA\u9760\u81EA\u5DF1\u5C31\u6539\u826F\u4E86\u51C0\u4E16\u4F1A\u7684Abbysol\uFF1F"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
-  CharacterName: "\u5E03\u6D1B\u514B"
+  CharacterName: "\u6728\u536B\u4E03"
   CharacterPortrait: {fileID: 0}
   HasProgressBar: 0
   AutoPlayIfNotContent: 1
@@ -1801,88 +1800,10 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u524D\u4EBA\uFF1F\u96BE\u9053\u8BF4\uFF0C\u8239\u4E0A\u4E4B\u524D\u4E5F\u53D1\u751F\u8FC7\u5E73\u6C11\u8D77\u4E49\u5417\uFF1F\u6211\u600E\u4E48\u5B8C\u5168\u6CA1\u542C\u8BF4\u8FC7\uFF1F"
+  DialogText: "\u524D\u4EBA\uFF1F\u4E5F\u662F\u4E0B\u5C42\u5DE5\u533A\u7684\u5417\uFF0C\u6211\u600E\u4E48\u5B8C\u5168\u6CA1\u542C\u8BF4\u8FC7\uFF1F"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u6728\u536B\u4E03"
-  CharacterPortrait: {fileID: 0}
-  HasProgressBar: 0
-  AutoPlayIfNotContent: 1
-  BeforeDialogInvokeAction: 
-  AfterDialogInvokeAction: 
-  Options: []
-  NextDialog: {fileID: 0}
---- !u!114 &3972713013555515585
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ffc0c38e31844b7976ae8323e75349c, type: 3}
-  m_Name: Dialog
-  m_EditorClassIdentifier: 
-  graph: {fileID: 11400000}
-  position: {x: 3000, y: -264}
-  ports:
-    keys:
-    - PreNode
-    - Options
-    - NextDialog
-    values:
-    - _fieldName: PreNode
-      _node: {fileID: 3972713013555515585}
-      _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      connections:
-      - fieldName: NextDialog
-        node: {fileID: 5036570409529379792}
-        reroutePoints: []
-      _direction: 0
-      _connectionType: 0
-      _typeConstraint: 0
-      _dynamic: 0
-    - _fieldName: Options
-      _node: {fileID: 3972713013555515585}
-      _typeQualifiedName: OptionData[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-        PublicKeyToken=null
-      connections: []
-      _direction: 1
-      _connectionType: 0
-      _typeConstraint: 0
-      _dynamic: 0
-    - _fieldName: NextDialog
-      _node: {fileID: 3972713013555515585}
-      _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      connections:
-      - fieldName: PreNode
-        node: {fileID: -8269546967905792653}
-        reroutePoints: []
-      _direction: 1
-      _connectionType: 0
-      _typeConstraint: 0
-      _dynamic: 0
-  PreNode: {fileID: 0}
-  ClueNames: []
-  Background: {fileID: 0}
-  BackgroundCharacterPortraits: []
-  NotBackground: 0
-  BackgroundIsFadeIn: 0
-  BackgroundIsFadeOut: 0
-  SlotPrefab: {fileID: 0}
-  DialogTipTexts: []
-  DialogAudio: {fileID: 0}
-  DialogBGM: {fileID: 0}
-  IsDialogBGMFade: 1
-  DialogBGMFadeTime: 1
-  CharacterAudioVolume: 1
-  BGMVolume: 1
-  Video: {fileID: 0}
-  DialogText: "\u7684\u786E\uFF0C\u5728\u8FD9\u4E2A\u5730\u65B9\u9047\u5230\u5FD7\u540C\u9053\u5408\u7684\u540C\u80DE\uFF0C\u662F\u4EF6\u5F88\u96BE\u5F97\u7684\u4E8B\u3002"
-  IsConstantVelocity: 1
-  DialogTypeWriterDuration: 1
-  CharacterName: 
   CharacterPortrait: {fileID: 0}
   HasProgressBar: 0
   AutoPlayIfNotContent: 1
@@ -1903,7 +1824,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 2280, y: -264}
+  position: {x: 2136, y: -280}
   ports:
     keys:
     - PreNode
@@ -1915,7 +1836,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: NextDialog
-        node: {fileID: -3198380248505748067}
+        node: {fileID: 9150357788687045714}
         reroutePoints: []
       _direction: 0
       _connectionType: 0
@@ -1935,7 +1856,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: PreNode
-        node: {fileID: -9137305989898526955}
+        node: {fileID: -3198380248505748067}
         reroutePoints: []
       _direction: 1
       _connectionType: 0
@@ -2058,7 +1979,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 2760, y: -264}
+  position: {x: 3096, y: -280}
   ports:
     keys:
     - PreNode
@@ -2090,7 +2011,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: PreNode
-        node: {fileID: 3972713013555515585}
+        node: {fileID: -8269546967905792653}
         reroutePoints: []
       _direction: 1
       _connectionType: 0
@@ -2106,14 +2027,14 @@ MonoBehaviour:
   BackgroundIsFadeOut: 0
   SlotPrefab: {fileID: 0}
   DialogTipTexts: []
-  DialogAudio: {fileID: 0}
+  DialogAudio: {fileID: 8300000, guid: efffe4ec142685b48ba3a200665faf85, type: 3}
   DialogBGM: {fileID: 0}
   IsDialogBGMFade: 1
   DialogBGMFadeTime: 1
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u2026\u2026"
+  DialogText: "\u54EA\u6709\u90A3\u4E48\u5938\u5F20\uFF0C\u804C\u8D23\u800C\u5DF2\u2026\u2026"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u6728\u536B\u4E03"
@@ -2137,7 +2058,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 3720, y: -264}
+  position: {x: 3928, y: -280}
   ports:
     keys:
     - PreNode
@@ -2192,7 +2113,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u8FD9\u600E\u4E48\u8BF4\uFF1F\u6BCF\u4E2A\u4EBA\u90FD\u4F1A\u4E0D\u4E00\u6837\u5417\uFF1F"
+  DialogText: "\u4EC0\u4E48\u610F\u601D\uFF1F\u89C9\u9192\u7684\u80FD\u529B\u8FD8\u5206\u7C7B\u578B\u5417\uFF1F"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u6728\u536B\u4E03"
@@ -2216,7 +2137,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 1336, y: -264}
+  position: {x: 1096, y: -296}
   ports:
     keys:
     - PreNode
@@ -2295,7 +2216,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 392, y: -264}
+  position: {x: 88, y: -248}
   ports:
     keys:
     - PreNode
@@ -2374,7 +2295,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 1112, y: -264}
+  position: {x: 808, y: -264}
   ports:
     keys:
     - PreNode
@@ -2532,7 +2453,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 1800, y: -264}
+  position: {x: 1880, y: -280}
   ports:
     keys:
     - PreNode
@@ -2544,7 +2465,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: NextDialog
-        node: {fileID: 9153667189388335599}
+        node: {fileID: -3331761364115161440}
         reroutePoints: []
       _direction: 0
       _connectionType: 0
@@ -2564,7 +2485,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: PreNode
-        node: {fileID: -3198380248505748067}
+        node: {fileID: 4451625870269852955}
         reroutePoints: []
       _direction: 1
       _connectionType: 0
@@ -2580,14 +2501,14 @@ MonoBehaviour:
   BackgroundIsFadeOut: 0
   SlotPrefab: {fileID: 0}
   DialogTipTexts: []
-  DialogAudio: {fileID: 0}
+  DialogAudio: {fileID: 8300000, guid: d6a8253dcd576cf4b833df896e596855, type: 3}
   DialogBGM: {fileID: 0}
   IsDialogBGMFade: 1
   DialogBGMFadeTime: 1
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u2026\u2026\uFF1F"
+  DialogText: "\u2026\u2026\u554A\uFF0C\u8FD9\u6837\u5417\uFF1F"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u6728\u536B\u4E03"
@@ -2611,7 +2532,7 @@ MonoBehaviour:
   m_Name: Dialog
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
-  position: {x: 1560, y: -264}
+  position: {x: 1384, y: -296}
   ports:
     keys:
     - PreNode
@@ -2643,7 +2564,7 @@ MonoBehaviour:
       _typeQualifiedName: XNode.Node, XNode, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: PreNode
-        node: {fileID: 9150357788687045714}
+        node: {fileID: -3331761364115161440}
         reroutePoints: []
       _direction: 1
       _connectionType: 0
@@ -2666,7 +2587,7 @@ MonoBehaviour:
   CharacterAudioVolume: 1
   BGMVolume: 1
   Video: {fileID: 0}
-  DialogText: "\u4F60\u770B\u8D77\u6765\u5F88\u5E74\u8F7B\u554A\uFF01\u535A\u58EB\u5C45\u7136\u62DB\u4F60\u5F53\u961F\u957F\u4E86\uFF1F\u5979\u53EF\u662F\u597D\u4E45\u90FD\u6CA1\u6253\u7B97\u627E\u540C\u76DF\u4E86\uFF0C\u600E\u4E48\u7A81\u7136\u2026\u2026\u4F60\u662F\u54EA\u91CC\u7A81\u7136\u5438\u5F15\u5230\u5979\u4E86\u5462\uFF1F"
+  DialogText: "\u4F60\u770B\u8D77\u6765\u5F88\u5E74\u8F7B\u554A\uFF01\u71B5\u535A\u58EB\u5C45\u7136\u76F4\u63A5\u8BA9\u4F60\u5F53\u961F\u957F\u4E86\uFF1F\u5636\u2026\u2026\u4F60\u662F\u54EA\u91CC\u7A81\u7136\u5438\u5F15\u5230\u5979\u4E86\u5462\uFF1F"
   IsConstantVelocity: 1
   DialogTypeWriterDuration: 1
   CharacterName: "\u5E03\u6D1B\u514B"
